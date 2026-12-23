@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#ffefe2"/><stop offset="1" stop-color="#f6d2c9"/></radialGradient>
+    <pattern id="crumb" width="30" height="23" patternUnits="userSpaceOnUse">
+      <path d="m3 5 3 1m12 6 2-1m4-9 2 2M8 19h2" stroke="#b2724f" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h360v360H0z" fill="url(#bg)"/>
+  <ellipse cx="183" cy="261" rx="136" ry="41" fill="#e7bdb1"/>
+  <g stroke="#784132" stroke-width="3.2">
+    <ellipse cx="180" cy="242" rx="151" ry="54" fill="#ffe3d9"/>
+    <ellipse cx="180" cy="234" rx="151" ry="54" fill="#fff8e9"/>
+    <ellipse cx="180" cy="235" rx="130" ry="40" stroke="#da988a" stroke-width="2"/>
+    <path d="m66 146 166 23 58-37-3 93-55 30-164-21Z" fill="#edbc84"/>
+    <path d="m66 146 166 23 58-37-3 93-55 30-164-21Z" fill="url(#crumb)"/>
+    <path d="m67 184 165 22 57-32v18l-57 32-165-23Z" fill="#fff8e9"/>
+    <path d="M232 255v-90m0 90 55-30 3-93-58 38" fill="#7d4326" fill-opacity=".16"/>
+    <path d="M65 141q8-13 29-16l142-40q22-6 40 11t15 44q-3 8-14 10t-13 14q-6 15-14 8t-12 4q-4 10-15 3c-11-9-18 9-24-2s-15-11-19-2-10 9-14 1-12-10-22-6-17-9-30-5-11 15-20 11-1-19-16-18q-17 2-13-17Z" fill="#fff9ec"/>
+    <path d="m70 143 159 21 60-37" stroke="#dfa883" stroke-width="2.3" stroke-dasharray="8 6 3 5"/>
+    <path d="m115 133 7-5m19 11 5-2m28-13 9 2m31 16 7-3m18-12 6 2m-25-19 3-3m32-6 4 4m-94 41 4-1m25-43q-3-14-16-13c-21 2-12 29 16 39 27-16 30-42 10-40q-8 0-10 14Z" fill="#e79295"/>
+    <path d="M71 73q16 3 18 21 2-21 17-24-16-3-17-21-4 20-18 24Zm197-16q12-1 15 14 0-15 13-16-11-1-13-15-2 15-15 17Z" fill="#fff8e9" stroke="#c57772"/>
+  </g>
+</svg>
